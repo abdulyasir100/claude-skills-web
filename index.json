@@ -1,5 +1,5 @@
 {
-  "count": 97,
+  "count": 98,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -520,6 +520,16 @@
       "entry": "SKILL.md",
       "file_count": 8,
       "size_bytes": 31012
+    },
+    {
+      "id": "product-tour",
+      "name": "product-tour",
+      "description": "Use when asked to add a product tour, onboarding walkthrough, first-visit guide, feature highlight, \"show me around\", tutorial overlay or coach marks to a web app or site (dashboards, admin panels, landing pages). Builds it with a pinned, vendored driver.js 1.14.0 and a cobalt-on-white / navy popover theme. Not for written docs, video tutorials or in-game tutorials.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 6,
+      "size_bytes": 65556
     },
     {
       "id": "project-planner",

@@ -1,0 +1,49 @@
+/* product-tour theme for driver.js 1.14.0. Load after driver.css. Pick one class with popoverClass:
+   "tour-cobalt" = electric cobalt on white, HUD details (default for product UIs)
+   "tour-atlas"  = navy sky, hairline rules (for dark dashboards)
+   Override the --tour-* variables on :root to match a project's own tokens. */
+:root {
+  --tour-ink: #0b1b3f; --tour-paper: #ffffff; --tour-accent: #1f4bff; --tour-muted: #5b6b8c;
+  --tour-rule: rgba(31, 75, 255, .28); --tour-radius: 10px;
+  --tour-font: inherit; --tour-mono: ui-monospace, "JetBrains Mono", Consolas, monospace;
+}
+.driver-popover.tour-cobalt, .driver-popover.tour-atlas {
+  font-family: var(--tour-font); border-radius: var(--tour-radius); padding: 18px 18px 14px;
+  max-width: 340px; box-shadow: 0 18px 48px -18px rgba(11, 27, 63, .45);
+}
+.driver-popover.tour-cobalt { background: var(--tour-paper); color: var(--tour-ink); border: 1px solid var(--tour-rule); overflow: visible; }
+.driver-popover.tour-atlas  { background: #0d1630; color: #e6ecff; border: 1px solid rgba(160, 180, 255, .25); }
+.driver-popover.tour-cobalt .driver-popover-title, .driver-popover.tour-atlas .driver-popover-title {
+  font-size: 15px; font-weight: 650; letter-spacing: .01em; margin: 0 0 6px;
+}
+.driver-popover.tour-cobalt .driver-popover-description, .driver-popover.tour-atlas .driver-popover-description {
+  font-size: 13.5px; line-height: 1.5; color: inherit; opacity: .86;
+}
+/* HUD corner ticks */
+.driver-popover.tour-cobalt::before, .driver-popover.tour-cobalt::after {
+  content: ""; position: absolute; width: 10px; height: 10px; border: 1.5px solid var(--tour-accent); pointer-events: none;
+}
+.driver-popover.tour-cobalt::before { top: -6px; left: -6px; border-right: 0; border-bottom: 0; }
+.driver-popover.tour-cobalt::after  { bottom: -6px; right: -6px; border-left: 0; border-top: 0; }
+.driver-popover.tour-cobalt .driver-popover-progress-text, .driver-popover.tour-atlas .driver-popover-progress-text {
+  font-family: var(--tour-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--tour-muted);
+}
+.driver-popover.tour-atlas .driver-popover-progress-text { color: #8fa3d9; }
+.driver-popover.tour-cobalt .driver-popover-footer button, .driver-popover.tour-atlas .driver-popover-footer button {
+  font: 600 12.5px/1 var(--tour-font); text-shadow: none; border-radius: 7px; padding: 8px 12px; transition: transform .15s ease, background .15s ease;
+}
+.driver-popover.tour-cobalt .driver-popover-next-btn { background: var(--tour-accent); color: #fff; border: 1px solid var(--tour-accent); }
+.driver-popover.tour-cobalt .driver-popover-prev-btn { background: transparent; color: var(--tour-ink); border: 1px solid var(--tour-rule); }
+.driver-popover.tour-atlas .driver-popover-next-btn { background: #e6ecff; color: #0d1630; border: 1px solid #e6ecff; }
+.driver-popover.tour-atlas .driver-popover-prev-btn { background: transparent; color: #e6ecff; border: 1px solid rgba(160, 180, 255, .35); }
+.driver-popover .driver-popover-footer button:hover { transform: translateY(-1px); }
+.driver-popover .driver-popover-footer button:focus-visible { outline: 2px solid var(--tour-accent); outline-offset: 2px; }
+.driver-popover.tour-cobalt .driver-popover-arrow-side-left.driver-popover-arrow { border-left-color: var(--tour-paper); }
+.driver-popover.tour-cobalt .driver-popover-arrow-side-right.driver-popover-arrow { border-right-color: var(--tour-paper); }
+.driver-popover.tour-cobalt .driver-popover-arrow-side-top.driver-popover-arrow { border-top-color: var(--tour-paper); }
+.driver-popover.tour-cobalt .driver-popover-arrow-side-bottom.driver-popover-arrow { border-bottom-color: var(--tour-paper); }
+.driver-popover.tour-atlas .driver-popover-arrow-side-left.driver-popover-arrow { border-left-color: #0d1630; }
+.driver-popover.tour-atlas .driver-popover-arrow-side-right.driver-popover-arrow { border-right-color: #0d1630; }
+.driver-popover.tour-atlas .driver-popover-arrow-side-top.driver-popover-arrow { border-top-color: #0d1630; }
+.driver-popover.tour-atlas .driver-popover-arrow-side-bottom.driver-popover-arrow { border-bottom-color: #0d1630; }
+@media (prefers-reduced-motion: reduce) { .driver-popover .driver-popover-footer button { transition: none; } }
