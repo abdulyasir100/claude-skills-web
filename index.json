@@ -1,5 +1,5 @@
 {
-  "count": 80,
+  "count": 91,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -20,6 +20,16 @@
       "entry": "SKILL.md",
       "file_count": 1,
       "size_bytes": 8641
+    },
+    {
+      "id": "agent-reach",
+      "name": "agent-reach",
+      "description": "MUST USE when user wants to research/search/look up/find anything on the internet — e.g. \"research this topic\", \"do a deep dive on X\", \"search the web for X\", \"see what people say about X\", \"look this up\". Also MUST USE when user mentions any platform or shares any URL/link: Twitter/X, Reddit, Facebook, Instagram, YouTube, GitHub, Bilibili, XiaoHongShu, Xiaoyuzhou Podcast, LinkedIn/Boss直聘/jobs/recruiting, V2EX, Xueqiu (stocks), RSS. 16 platforms, multi-backend routing (OpenCLI / per-platform CLIs / APIs). Zero config for 6 channels. Run `agent-reach doctor --json` to see which backend serves each platform right now. NOT for: writing reports/analysis/translation (this skill only FETCHES internet content); posting/commenting/liking (write operations); platforms that already have a dedicated skill installed (prefer that skill).",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 9,
+      "size_bytes": 40656
     },
     {
       "id": "ai-agents-architect",
@@ -332,6 +342,16 @@
       "size_bytes": 7931
     },
     {
+      "id": "hallmark",
+      "name": "hallmark",
+      "description": "Hallmark design skill (adopted 2026-11-17). Use ONLY when the user names Hallmark (`/hallmark <prompt>`, `/hallmark redesign <path>`, `/hallmark audit <path>`). Never for ordinary UI work; impeccable and frontend-design cover that.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 162,
+      "size_bytes": 6898713
+    },
+    {
       "id": "high-end-visual-design",
       "name": "high-end-visual-design",
       "description": "Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic.",
@@ -392,6 +412,16 @@
       "size_bytes": 37841
     },
     {
+      "id": "indonesian-writing",
+      "name": "indonesian-writing",
+      "description": "Pedoman menulis bahasa Indonesia yang bermutu dan bebas AI slop untuk semua ragam: diksi, kata baku, EYD V, lima tingkat kesopanan bahasa, plus aturan khusus copywriting/marketing, teks situs & UX writing, konten SEO, dan karya ilmiah. Pakai skill ini setiap kali tugasnya menghasilkan, menyunting, menerjemahkan, atau menilai teks bahasa Indonesia apa pun bentuknya (artikel, caption, iklan, email, microcopy, pesan galat, halaman web, abstrak, skripsi, laporan, dokumentasi, pesan obrolan), termasuk saat pengguna hanya berkata 'tulis dalam bahasa Indonesia', 'bikin lebih natural', 'perbaiki tulisan ini', 'rapikan ejaan dan tanda bacanya', atau 'cek AI slop-nya'. (Indonesian writing quality: anti-AI-slop rules, EYD V compliance, and register-aware style guides for marketing, UX/website copy, SEO content, and academic writing.)",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 16,
+      "size_bytes": 214130
+    },
+    {
       "id": "industrial-brutalist-ui",
       "name": "industrial-brutalist-ui",
       "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.",
@@ -440,6 +470,16 @@
       "entry": "SKILL.md",
       "file_count": 1,
       "size_bytes": 7986
+    },
+    {
+      "id": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "description": "Modern native web platform guides (Chrome/Edge/Firefox/MDN teams, offline copy). Use when writing or reviewing front-end HTML/CSS/client JS and the native way matters: dialogs/popovers, anchor positioning, view transitions, scroll-driven animation, container queries, forms and validation, accessibility, Core Web Vitals (LCP/INP/CLS), security, dates. Not for backend, infra or tooling.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 214,
+      "size_bytes": 2087641
     },
     {
       "id": "payment-integration",
@@ -770,6 +810,76 @@
       "entry": "SKILL.md",
       "file_count": 1,
       "size_bytes": 14271
+    },
+    {
+      "id": "ux-buttons",
+      "name": "ux-buttons",
+      "description": "Design or critique UI buttons — pick the right button type for the action's importance, apply sizing/label/state best practices, and gate stylistic levers like shape, shadows, FABs, and icon-only buttons. Trigger when the user asks to design, choose, style, or review buttons, CTAs, button labels, button hierarchy, or button states.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 12771
+    },
+    {
+      "id": "ux-information-architecture-audit",
+      "name": "ux-information-architecture-audit",
+      "description": "Run a structured information architecture audit on a sitemap, navigation tree, category structure, menu labels, or multi-screen product. Produces a severity-rated issue list with concrete fixes — catches scheme/task mismatches, narrow-and-deep hierarchies, low-information-scent labels, inconsistent labeling systems, single-path findability, and dead-end pages. Use when auditing IA, site structure, categories, taxonomy, or labels, or as a validation step after generating navigation or any multi-screen structure.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 14945
+    },
+    {
+      "id": "ux-menus",
+      "name": "ux-menus",
+      "description": "Design or critique UI menus — pick the right menu type (dropdown, cascading, contextual, single/multi-select, search, inline) for the action set, and apply item ordering, grouping, labeling, and state best practices. Trigger when the user asks to design or review a menu, dropdown, context/right-click menu, overflow (⋮) menu, or asks how to organize actions into a menu.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 11128
+    },
+    {
+      "id": "ux-microcopy",
+      "name": "ux-microcopy",
+      "description": "Write or improve UX microcopy — button labels, error and empty states, tooltips, form labels, notifications, and confirmations — so it's clear, concise, action-oriented, and on-voice. Trigger when asked to write microcopy, improve a button label or error message, write copy for a flow, or make interface copy clearer or friendlier.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 8796
+    },
+    {
+      "id": "ux-microcopy-audit",
+      "name": "ux-microcopy-audit",
+      "description": "Audit interface copy — labels, buttons, errors, empty states, tooltips, notifications, form hints — against UX-writing standards. Produces a severity-rated issue list with concrete rewrites. Use when reviewing UI copy for clarity, tone, and consistency, or as a validation step on any generated screen.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 7716
+    },
+    {
+      "id": "ux-navigation",
+      "name": "ux-navigation",
+      "description": "Design or critique navigation systems — match the nav pattern (top bar, sidebar, tabs, hamburger, mega menu, bottom nav) to the information architecture, and apply wayfinding, header, breadcrumb, and pagination best practices. Trigger when the user asks to design or review navigation, menus, navbars, sidebars, tabs, breadcrumbs, headers, pagination, or asks \"how should users move around\" a site or app.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 14154
+    },
+    {
+      "id": "ux-writing-ja",
+      "name": "ux-writing-ja",
+      "description": "日本語SaaSアプリのUXライティングスキル。UIテキストの作成・レビュー・修正時に必ず使う。i18nファイル（ja.json/en.json）の編集、ボタンラベル・エラーメッセージ・確認ダイアログ・空状態・トースト・フォームラベル・ヘルパーテキストなどUIコンポーネントのテキストを書くとき、「UXライティング」「UIテキスト」「エラーメッセージを直して」「ボタンの文言」「i18nの文言」「コピーを改善」などのキーワードで必ず起動する。",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 16086
     },
     {
       "id": "visualization-expert",
