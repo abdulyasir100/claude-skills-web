@@ -1,5 +1,5 @@
 {
-  "count": 91,
+  "count": 97,
   "skills": [
     {
       "id": "3d-web-experience",
@@ -130,6 +130,16 @@
       "entry": "SKILL.md",
       "file_count": 8,
       "size_bytes": 39859
+    },
+    {
+      "id": "company-valuation",
+      "name": "company-valuation",
+      "description": "Estimate a public company's intrinsic value with DCF, relative (peer multiple), and sum-of-the-parts (SOTP) methods, then blend them into an implied share price with upside/downside vs the market price, a WACC and terminal-growth sensitivity grid, and bull/base/bear scenarios. Use this skill whenever the user asks what a company or ticker is worth: fair value, intrinsic value, implied share price, a price target from fundamentals, whether it is overvalued or undervalued, building a DCF (WACC, terminal value, discounted cash flow), EV/EBITDA or P/E based targets, peer comparison valuation, or SOTP and conglomerate discounts. Run the model rather than answering valuation questions from memory.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 6,
+      "size_bytes": 42190
     },
     {
       "id": "content-creator",
@@ -432,6 +442,16 @@
       "size_bytes": 8548
     },
     {
+      "id": "legal-compliance",
+      "name": "legal-compliance",
+      "description": "Use when building, launching or reviewing anything the public can reach (website, web app, mobile app, SaaS, marketing email), especially with sign-ups, forms, payments, subscriptions, cookies, analytics, ads or third-party SDKs, or when asked about a privacy policy, terms of service, refund policy, cookie banner, GDPR, UU PDP, COPPA, accessibility or avoiding being sued. Not for Tailscale-only, localhost or owner-only tools.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 2,
+      "size_bytes": 5316
+    },
+    {
       "id": "mcp-builder",
       "name": "mcp-builder",
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
@@ -602,6 +622,16 @@
       "size_bytes": 37284
     },
     {
+      "id": "sepa-strategy",
+      "name": "sepa-strategy",
+      "description": "Analyze stocks with Mark Minervini's SEPA (Specific Entry Point Analysis) methodology: stage analysis, the 8-condition trend template, fundamentals, VCP and other base patterns, pivot-point entries, market environment, and risk-based position sizing. Use this skill whenever the user mentions SEPA, Minervini, superperformance, the trend template, VCP (volatility contraction pattern), Stage 2, pivot or breakout entries, moving-average stacking (price above the 50/150/200-day MAs), breakout volume, position sizing from risk percentage, growth-stock screening or swing-trade entry criteria, or bases such as cup-with-handle, flat base, bull flag, or high tight flag. Also use it when the user asks \"should I buy this stock\" or \"is this a good setup\" about a growth or momentum name, or shares a chart for pattern analysis.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 9,
+      "size_bytes": 45403
+    },
+    {
       "id": "skill-audit",
       "name": "skill-audit",
       "description": "Audit installed Clawdbot/MCP skills for security risks using SkillLens. Detects exfiltration, execution, persistence, privilege bypass, prompt injection, and overbroad triggers. Produces risk-scored reports with concrete evidence.",
@@ -650,6 +680,26 @@
       "entry": "SKILL.md",
       "file_count": 6,
       "size_bytes": 21496
+    },
+    {
+      "id": "stock-correlation",
+      "name": "stock-correlation",
+      "description": "Analyze how stocks move together using Yahoo Finance price history (yfinance): find correlated peers for a ticker, measure correlation, beta, and spread between specific tickers, cluster a group into a correlation matrix, and track rolling or regime-dependent correlation. Use this skill whenever the user asks what moves with a stock, what else drops when it drops, related tickers or sympathy plays, sector or supply-chain peers, pair trading or hedging pairs, beta or relative performance, correlation matrices, co-movement, or rolling/realized correlation — including well-known pairs like AMD/NVDA, GOOGL/AVGO, or LITE/COHR. With a single ticker, assume the user wants its correlated peers.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 3,
+      "size_bytes": 20126
+    },
+    {
+      "id": "stock-liquidity",
+      "name": "stock-liquidity",
+      "description": "Analyze how liquid a stock is using Yahoo Finance data (yfinance): bid-ask spreads, volume and dollar volume (ADTV), top-of-book and options depth, square-root market impact and slippage estimates, turnover ratio, and Amihud illiquidity, rolled into a liquidity grade. Use this skill whenever the user asks about liquidity or trading costs — how easily a position can be entered or exited, what a large order would do to the price, spread or execution-cost estimates, order book depth, volume patterns, or liquidity comparisons — especially for small caps, penny stocks, and thinly traded names.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 3,
+      "size_bytes": 36163
     },
     {
       "id": "strategy-advisor",
@@ -910,6 +960,16 @@
       "entry": "SKILL.md",
       "file_count": 1,
       "size_bytes": 9164
+    },
+    {
+      "id": "yfinance-data",
+      "name": "yfinance-data",
+      "description": "Fetch financial and market data with the yfinance Python library (Yahoo Finance). Use this skill whenever the user wants stock data: current quotes and price history, financial statements (income statement, balance sheet, cash flow), options chains, dividends and splits, earnings and analyst estimates, price targets and ratings, institutional and insider holdings, news, multi-ticker comparisons, stock screens, or sector and industry data. Use it even when the user gives only a ticker symbol (AAPL, MSFT, TSLA) and the intent has to be inferred. For earnings previews or recaps, estimate revisions, valuation, correlation, liquidity, or ETF premium analysis, prefer the dedicated skill.",
+      "version": "1.0.0",
+      "author": "",
+      "entry": "SKILL.md",
+      "file_count": 3,
+      "size_bytes": 17025
     }
   ]
 }
